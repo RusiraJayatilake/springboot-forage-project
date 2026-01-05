@@ -17,11 +17,11 @@ public class UserRecord {
 
     protected UserRecord() {
     }
-
-    public UserRecord(String name, float balance) {
-        this.name = name;
-        this.balance = balance;
-    }
+//
+//    public UserRecord(String name, float balance) {
+//        this.name = name;
+//        this.balance = balance;
+//    }
 
     @Override
     public String toString() {
